@@ -10,9 +10,9 @@ from pages.secure_page import SecurePage
     "username, password, error_message",
     [
         ("wrong_user", "SuperSecretPassword!", "Your username is invalid!"),
-        ("tomsmith", "wrong_password", "Your username is invalid!"),
+        ("tomsmith", "wrong_password", "Your password is invalid!"),
         ("", "", "Your username is invalid!"),
-        ("tomsmith", "", "Your username is invalid!"),
+        ("tomsmith", "", "Your password is invalid!"),
     ],
 )
 def test_login_with_invalid_creds(
