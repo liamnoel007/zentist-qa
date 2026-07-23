@@ -1,1 +1,1 @@
-pytest_plugins: list = ["tests.fixtures"]
+pytest_plugins = ["tests.fixtures"]
