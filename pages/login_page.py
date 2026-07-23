@@ -5,6 +5,7 @@ from pages.base_page import BasePage
 
 
 class LoginPage(BasePage):
+    """страница входа"""
 
     def __init__(self, page: Page) -> None:
         super().__init__(page)
