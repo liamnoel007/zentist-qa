@@ -7,6 +7,10 @@ from playwright.sync_api import (
     sync_playwright,
 )
 
+from pages.login_page import LoginPage
+from pages.main_page import MainPage
+from pages.secure_page import SecurePage
+
 
 @pytest.fixture(scope="session")
 def browser():
@@ -39,3 +43,18 @@ def page(context: BrowserContext):
         yield page
     finally:
         page.close()
+
+
+@pytest.fixture
+def main_page(page: Page) -> MainPage:
+    return MainPage(page)
+
+
+@pytest.fixture
+def login_page(page: Page) -> LoginPage:
+    return LoginPage(page)
+
+
+@pytest.fixture
+def secure_page(page: Page) -> SecurePage:
+    return SecurePage(page)
